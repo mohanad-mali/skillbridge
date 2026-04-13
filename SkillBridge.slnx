@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SkillBridge.API/SkillBridge.API.csproj" />
+  <Project Path="SkillBridge.Application/SkillBridge.Application.csproj" />
+  <Project Path="SkillBridge.Domain/SkillBridge.Domain.csproj" />
+  <Project Path="SkillBridge.Infrastructure/SkillBridge.Infrastructure.csproj" />
+</Solution>
